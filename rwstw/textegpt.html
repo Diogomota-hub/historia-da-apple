@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog - A História da Apple</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; background-color: #f4f4f4; }
+    header { background: #000; color: #fff; padding: 20px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; }
+    nav a { color: #fff; margin-left: 20px; text-decoration: none; }
+    .hero { background: url('hero.jpg') center/cover no-repeat; color: white; text-align: center; padding: 100px 20px; }
+    .hero h1 { font-size: 48px; }
+    .hero p { font-size: 20px; margin: 20px 0; }
+    .btn { background: #fff; color: #000; padding: 10px 25px; text-decoration: none; border-radius: 5px; font-weight: bold; }
+    .section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+    .section h2 { text-align: center; margin-bottom: 30px; font-size: 32px; }
+    .section .content { display: flex; flex-wrap: wrap; align-items: center; gap: 30px; }
+    .section img { width: 100%; max-width: 400px; border-radius: 10px; }
+    .reverse .content { flex-direction: row-reverse; }
+    .timeline { background: #fff; padding: 60px 20px; }
+    .timeline ul { list-style: none; padding: 0; max-width: 800px; margin: auto; }
+    .timeline li { margin-bottom: 15px; font-size: 18px; padding-left: 20px; position: relative; }
+    .timeline li::before { content: '\2022'; position: absolute; left: 0; color: #555; font-size: 20px; }
+    .legacy { text-align: center; padding: 60px 20px; background: #eee; }
+    .legacy img { width: 200px; border-radius: 50%; margin-bottom: 20px; }
+    blockquote { font-style: italic; margin: 20px 0; font-size: 20px; }
+    footer { background: #000; color: #fff; text-align: center; padding: 30px 20px; }
+    footer a { color: #fff; margin: 0 10px; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🍏 AppleBlog</div>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#fundacao">Fundação</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#legado">Legado</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="inicio">
+    <h1>A Incrível Jornada da Apple</h1>
+    <p>Do fundo de uma garagem à liderança mundial em tecnologia</p>
+    <a href="#fundacao" class="btn">Leia mais</a>
+  </section>
+
+  <section class="section" id="fundacao">
+    <h2>Como Tudo Começou (1976)</h2>
+    <div class="content">
+      <img src="img/garage.jpg" alt="Garagem Apple">
+      <p>A Apple Inc. foi fundada por Steve Jobs, Steve Wozniak e Ronald Wayne em 1º de abril de 1976. A primeira criação foi o Apple I, um computador montado manualmente e vendido sem monitor ou teclado. O objetivo era tornar o computador pessoal algo acessível e amigável ao usuário comum.</p>
+    </div>
+  </section>
+
+  <section class="section reverse">
+    <h2>O Nascimento da Marca (1977–1980)</h2>
+    <div class="content">
+      <img src="img/apple2.jpg" alt="Apple II">
+      <p>Em 1977, a Apple lançou o Apple II, um dos primeiros computadores com gráficos coloridos. Foi um enorme sucesso comercial, e ajudou a estabelecer a Apple como uma empresa promissora no mercado.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Macintosh e a Revolução (1984)</h2>
+    <div class="content">
+      <img src="img/macintosh.jpg" alt="Macintosh 1984">
+      <p>O Macintosh foi o primeiro computador pessoal com interface gráfica acessível ao público. Seu lançamento foi marcado por um comercial icônico dirigido por Ridley Scott, exibido durante o Super Bowl.</p>
+    </div>
+  </section>
+
+  <section class="section reverse">
+    <h2>A Saída de Steve Jobs (1985)</h2>
+    <div class="content">
+      <img src="img/jobs-exit.jpg" alt="Saída de Steve Jobs">
+      <p>Em 1985, após disputas com a diretoria, Steve Jobs foi forçado a deixar a Apple. Durante esse tempo, fundou a NeXT e comprou a Pixar. A Apple entrou em um período de estagnação.</p>
+    </div>
+  </section>
+
+  <section class="section" id="produtos">
+    <h2>O Retorno e a Inovação (1997–2011)</h2>
+    <div class="content">
+      <img src="img/imac.jpg" alt="iMac">
+      <p>Com o retorno de Jobs em 1997, a Apple lançou produtos revolucionários: o iMac (1998), iPod (2001), iTunes Store (2003), iPhone (2007), App Store (2008) e o iPad (2010). Esses lançamentos mudaram completamente o mercado da tecnologia.</p>
+    </div>
+  </section>
+
+  <section class="legacy" id="legado">
+    <h2>O Legado de Steve Jobs</h2>
+    <img src="img/jobs.jpg" alt="Steve Jobs">
+    <blockquote>“Inovação distingue um líder de um seguidor.”</blockquote>
+    <p>Steve Jobs faleceu em 5 de outubro de 2011. Seu legado vive na cultura de design, simplicidade e experiência do usuário da Apple.</p>
+  </section>
+
+  <section class="timeline">
+    <h2>Linha do Tempo</h2>
+    <ul>
+      <li><strong>1976:</strong> Apple I</li>
+      <li><strong>1984:</strong> Macintosh</li>
+      <li><strong>2001:</strong> iPod</li>
+      <li><strong>2007:</strong> iPhone</li>
+      <li><strong>2010:</strong> iPad</li>
+      <li><strong>2020:</strong> Chips M1</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>Projeto educacional feito por Diogo Mota</p>
+    <div>
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </footer>
+</body>
+</html>
